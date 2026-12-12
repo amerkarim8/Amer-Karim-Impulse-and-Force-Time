@@ -1,0 +1,10 @@
+{
+  "name": "amer-karim-impulse-and-force-time",
+  "version": "1.0.0",
+  "description": "Impulse in Arabic: the change of momentum a hit gives, the average force over a contact time, a stop from a speed and a distance, and the area under a force-time graph",
+  "main": "lib.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["physics", "impulse", "momentum", "force", "arabic", "thanawiya"],
+  "author": "Amer Karim",
+  "license": "MIT"
+}
